@@ -37,7 +37,6 @@ Bien que dépréciée dans le développement Android moderne au profit des Corou
 ---
 
 ## Démonstration du Projet
-La vidéo de démonstration se trouve dans le dossier local du projet :
 
 
 https://github.com/user-attachments/assets/f58bebe6-5ea3-47da-ac8a-d3d4b96b2922
