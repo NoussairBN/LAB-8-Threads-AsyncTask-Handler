@@ -44,4 +44,4 @@ https://github.com/user-attachments/assets/f58bebe6-5ea3-47da-ac8a-d3d4b96b2922
 
 
 
-> *Ce lab a été développé dans le cadre d'un module technique sur la performance et le multi-threading Android.*
+> *Ce lab a été développé dans le cadre du module Programmation Mobile : Android avec Java.*
