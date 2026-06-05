@@ -39,6 +39,9 @@ Bien que dépréciée dans le développement Android moderne au profit des Corou
 ## Démonstration du Projet
 La vidéo de démonstration se trouve dans le dossier local du projet :
 
-![demovideo](/demo/system_demo.mp4)
+
+https://github.com/user-attachments/assets/f58bebe6-5ea3-47da-ac8a-d3d4b96b2922
+
+
 
 > *Ce lab a été développé dans le cadre d'un module technique sur la performance et le multi-threading Android.*
